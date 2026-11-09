@@ -17,11 +17,12 @@ terminal, shell, Hyprland, editor, and application colors from it.
 
 ## Wallpapers
 
-The four backgrounds were copied from `~/Downloads/rust-{1,3,5,6}` when this
-theme was created. `1-rust-crab.jpeg` is ordered first as the default because it
+The six backgrounds were copied from `~/Downloads/rust-{1..6}` when this theme
+was created. `1-rust-crab.jpeg` is ordered first as the default because it
 combines the Rust mascot with reclaimed, oxidized machinery.
 
-Verify image authorship and redistribution rights before publishing this theme.
+The wallpaper images are licensed for redistribution; retain their applicable
+source and license information when publishing or repackaging the theme.
 
 ## Apply
 
