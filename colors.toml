@@ -1,0 +1,32 @@
+# Oxidization — dark iron, ferric red, and Rust-orange heat.
+mode = "dark"
+
+accent = "#ce5f38"
+selection = "#4b2420"
+muted = "#77514b"
+
+background = "#1b1110"
+dark_background = "#130b0a"
+darker_background = "#0c0706"
+lighter_background = "#2d1a17"
+
+foreground = "#e8d4c7"
+dark_foreground = "#74564f"
+light_foreground = "#bda59a"
+bright_foreground = "#f3e4da"
+
+red = "#d15b50"
+yellow = "#d3a24a"
+orange = "#d56a38"
+green = "#7f9a73"
+cyan = "#6f9d98"
+blue = "#6f8397"
+magenta = "#aa7180"
+brown = "#8b4a32"
+
+bright_red = "#f07868"
+bright_yellow = "#e8bb62"
+bright_green = "#9ab589"
+bright_cyan = "#8ab9b1"
+bright_blue = "#8fa5ba"
+bright_magenta = "#c78d9a"
