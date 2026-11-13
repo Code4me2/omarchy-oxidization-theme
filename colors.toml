@@ -2,6 +2,8 @@
 mode = "dark"
 
 accent = "#ce5f38"
+# GitHub Linguist's soft Rust language color, used for focused windows.
+hyprland_active_border = "#dea584"
 selection = "#4b2420"
 muted = "#77514b"
 
