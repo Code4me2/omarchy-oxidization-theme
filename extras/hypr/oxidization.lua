@@ -22,10 +22,10 @@ hl.config({
     inactive_opacity = 0.88,
     shadow = {
       enabled = true,
-      range = 12,
+      range = 9,
       render_power = 3,
-      -- GitHub Linguist's Rust color (#dea584) at 40% opacity.
-      color = "rgba(dea58466)",
+      -- GitHub Linguist's Rust color (#dea584) at roughly 33% opacity.
+      color = "rgba(dea58455)",
       color_inactive = "rgba(00000000)",
     },
   },
