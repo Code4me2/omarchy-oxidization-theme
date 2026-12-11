@@ -4,6 +4,12 @@ A dark Omarchy theme inspired by Rust the language and rust the physical
 phenomenon: blackened iron surfaces, ferric reds, hot oxide orange, muted steel,
 and small verdigris accents.
 
+## Preview
+
+![Oxidization desktop with a rust-chain wallpaper and warm terminal colors](preview.png)
+
+Personal information in the screenshot has been redacted.
+
 ## Palette
 
 - Background: `#1b1110`
@@ -46,15 +52,25 @@ hyprctl configerrors
 
 ## Wallpapers
 
-The six backgrounds were copied from `~/Downloads/rust-{1..6}` when this theme
-was created. `1-rust-crab.jpeg` is ordered first as the default because it
-combines the Rust mascot with reclaimed, oxidized machinery.
+The eight backgrounds are numbered in slideshow order, with
+`1-rust-gears.webp` as the default. The three newest additions were copied from
+recent Gemini-generated downloads and renamed to match the existing collection.
 
-The wallpaper images are licensed for redistribution; retain their applicable
-source and license information when publishing or repackaging the theme.
+Wallpaper permissions are separate from the theme's MIT license. See
+[WALLPAPERS.md](WALLPAPERS.md) for provenance and outstanding permissions;
+publication is pending that review.
 
 ## Apply
 
 ```sh
 omarchy theme set Oxidization
 ```
+
+## License
+
+Original theme configuration, the optional compositor preset, and documentation
+are available under the [MIT License](LICENSE).
+
+Wallpapers and third-party artwork visible in the screenshot are **not**
+relicensed under MIT. Their original rights remain in force; see
+[WALLPAPERS.md](WALLPAPERS.md) before redistribution.
