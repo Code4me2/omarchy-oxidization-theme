@@ -28,12 +28,14 @@ terminal, shell, Hyprland, editor, and application colors from it.
 window, removes the hard Hyprland border, and sets inactive-window opacity to
 `0.88`. It checks the active theme name and has no effect under other themes.
 
-Omarchy does not execute Lua from Git-installed themes. Review and install the
-preset as trusted user configuration:
+Omarchy does not execute Lua from Git-installed themes, and registry installs
+omit the optional preset. Clone the source separately, review the preset, and
+install it only as trusted user configuration:
 
 ```sh
+git clone https://github.com/Code4me2/omarchy-oxidization-theme
 install -Dm644 \
-  ~/.config/omarchy/themes/oxidization/extras/hypr/oxidization.lua \
+  omarchy-oxidization-theme/extras/hypr/oxidization.lua \
   ~/.config/hypr/oxidization.lua
 ```
 
@@ -63,7 +65,7 @@ theme's MIT license; see [WALLPAPERS.md](WALLPAPERS.md) for provenance and credi
 ## Install and apply
 
 ```sh
-omarchy theme install https://github.com/Code4me2/omarchy-oxidization
+omarchy theme install https://github.com/Code4me2/omarchy-oxidization-theme
 ```
 
 To reapply an already installed copy:
