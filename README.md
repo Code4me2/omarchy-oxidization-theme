@@ -52,15 +52,21 @@ hyprctl configerrors
 
 ## Wallpapers
 
-The eight backgrounds are numbered in slideshow order, with
-`1-rust-gears.webp` as the default. The three newest additions were copied from
-recent Gemini-generated downloads and renamed to match the existing collection.
+The eight backgrounds are named `oxidation-1` through `oxidation-8`, keeping
+their original image formats, with `oxidation-1.webp` as the default. The three
+newest additions were copied from recent Gemini-generated downloads.
 
-Wallpaper permissions are separate from the theme's MIT license. See
-[WALLPAPERS.md](WALLPAPERS.md) for provenance and outstanding permissions;
-publication is pending that review.
+The repository owner has confirmed that the wallpapers are permitted for
+distribution with this theme. Wallpaper permissions are separate from the
+theme's MIT license; see [WALLPAPERS.md](WALLPAPERS.md) for provenance and credits.
 
-## Apply
+## Install and apply
+
+```sh
+omarchy theme install https://github.com/Code4me2/omarchy-oxidization
+```
+
+To reapply an already installed copy:
 
 ```sh
 omarchy theme set Oxidization
